@@ -1,3 +1,5 @@
+# Pré-commencement
+
 ## Choisir visualisation simple et un jeu de données
 
 Visualisation de base : Visualisation TimeLine
