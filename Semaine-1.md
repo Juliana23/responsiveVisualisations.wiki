@@ -5,7 +5,7 @@ Ce projet a pour but dans un premier temps d’explorer comment deux visualisati
 
 ## Etat de l'art - 19/01
 
-### Les visualisations responsive
+### Les visualisations pour mobiles
 Dominikus Baur travaille sur les visualisations de données et les interactions mobiles. Il a fait plusieurs projets notamment deux anciens. 
 Celui-ci est très bien utilisable sur mobile: http://oecdregionalwellbeing.org/.
 Cependant un autre que je ne trouve pas pratique à utiliser sur les smartphones est le suivant: http://selfiecity.net/selfiexploratory/.
@@ -15,3 +15,7 @@ Un autre projet qu'il a pu faire met en avant une multitude d'interactions que n
 Ramik Sadana et John Stasko ont aussi fait un projet sur les visualisations multi-touch. Ils ont proposé plusieurs techniques d'interactions pour faire face aux données de masse présentées dans un diagramme de nuage.
 
 La difficulté est de savoir comment tenir au mieux les interactions sur les supports, notamment sur des supports de petites tailles.
+
+### Les visualisations responsive
+
+Différents projets ont commencé à travailler sur les visualisations responsive ayant pour but de créer des visualisations pour différents supports en utilisant le même code source.
