@@ -8,13 +8,18 @@ Quelles interactions doivent être mises en oeuvre sur un smartphone.
 
 ## Problèmes pour passer d'un support à un autre
 
-Lorsque nous utilisons un appareil avec une souris, le clic de la souris est précis pour naviguer, mais sur un petit écran, on perd cette option de navigation. En outre, la navigation en touchant des cibles minuscules est pratiquement impossible. 
+Lorsque nous utilisons un appareil avec une souris, le clic de la souris est précis pour naviguer. En revanche sur les supports tactiles le problème du « gros doigts » est récurrent car les cibles sont plus petites. La navigation, en touchant des cibles minuscules, est pratiquement impossible. 
 
-Les boutons Précédent/Suivant impliquent souvent encore trop le fait de taper des cibles minuscules. Nous devons éviter à l'utilisateur d'utiliser ces boutons lorsqu'il est entrain naviguer sur la visualisation.
+Les boutons Précédent/Suivant sur les smartphones impliquent encore trop le fait de taper des cibles minuscules. Nous devons éviter à l'utilisateur d'utiliser ces boutons lorsqu'il est entrain de naviguer sur la visualisation.
 
-Sur la visualisation Linear Chart il est impossible de sélectionner des zones précises.
-
+La visualisation Linear Chart sur un smartphone empèche la visualisation de zones précises.
 L'ajout d'un contrôle de zoom (zoom par pincement ou autrement) peut contribuer à la lisibilité, mais il ne faudrait pas pouvoir zoomez sur un seul point car le contexte se perdrait.
 
 
 ## Avantages suivant le support
+
+### Les smartphones
+
+Les smartphones offrent différentes possibilités d’interaction telles que le multifinger et la manipulation directe.
+Du fait de la portabilité des smartphones l’attention de l’utilisateur n’est pas pleinement focalisée sur le support. Il faut donc que l’information soit compréhensible en un coup d’œil. 
+Les smartphones contiennent des capteurs tels que le GPS, l’accéléromètre ou un capteur de lumière. Ces capteurs pourraient être utilisés pour cibler le contexte de l’utilisateur et proposer une visualisation mieux adaptée. Les visualisations pourraient être au courant de la situation géographique (par exemple filtrer les données en fonction de la position de l’utilisateur) ou des conditions d'éclairage (par exemple, adapter la luminosité ou le contraste).
