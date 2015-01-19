@@ -18,4 +18,4 @@ La difficulté est de savoir comment tenir au mieux les interactions sur les sup
 
 ### Les visualisations responsive
 
-Différents projets ont commencé à travailler sur les visualisations responsive ayant pour but de créer des visualisations pour différents supports en utilisant le même code source.
+Différents projets ont commencé à travailler sur les visualisations responsive ayant pour but de créer des visualisations pour différents supports en utilisant le même code source. Gabriel Florit crée des visualisations de données au Boston Globe et parle des difficultés d’adapter les visualisations de données aux différents supports https://source.opennews.org/en-US/articles/boston-globes-gabriel-florit-responsive-visualizat/.
