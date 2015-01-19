@@ -2,8 +2,8 @@
 
 ### Les visualisations responsive
 Dominikus Baur travaille sur les visualisations de données et les interactions mobiles. Il a fait plusieurs projets notamment deux anciens. 
-Celui-ci est très bien utilisable sur mobile: http://oecdregionalwellbeing.org/
-Cependant un autre que je ne trouve pas pratique à utiliser sur les smartphones est le suivant: http://selfiecity.net/selfiexploratory/
+Celui-ci est très bien utilisable sur mobile: http://oecdregionalwellbeing.org/.
+Cependant un autre que je ne trouve pas pratique à utiliser sur les smartphones est le suivant: http://selfiecity.net/selfiexploratory/.
 
 Un autre projet qu'il a pu faire met en avant une multitude d'interactions que nous pouvons faire sur une tablette pour un graphique empilé.
 
