@@ -1,11 +1,12 @@
 # Responsive Visualisations
 
+Ce wiki va comporter les développements et les étapes du projet intitulé "Responsive Visualisations" délivré par Aurélien Tabard.
+
 # Pré-commencement
 
 ## Choisir visualisation simple et un jeu de données
 
-Visualisation de base : Visualisation TimeLine
-Jeu de données : fichier tsv avec des dates pour l'axe des absisses et des points marqués pour l'axe des ordonnés
+Visualisation de base : Visualisation TimeLine et TreeMap
 
 ## Mettre en place le responsive
 
