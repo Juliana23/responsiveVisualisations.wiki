@@ -24,4 +24,4 @@ Différents projets ont commencé à travailler sur les visualisations responsiv
 ## Line Chart - 20/01
 
 La visualisation est une timeline pour le moment responsive mais avec aucune interaction.
-La difficulté est que les interactions certaines interactions sur l'ordinateur avec la précison de la souris ne seront pas possible sur les smartphones.
+Certaines interactions faites sur l'ordinateur avec la précison de la souris ne seront pas possible sur les smartphones. Notamment les étiquettes qui s'affichent sur une partie précise de la courbe lorsqu'on passe le doigt ou la souris.
