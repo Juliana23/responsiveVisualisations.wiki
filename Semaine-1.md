@@ -21,7 +21,7 @@ La difficulté est de savoir comment tenir au mieux les interactions sur les sup
 Différents projets ont commencé à travailler sur les visualisations responsive ayant pour but de créer des visualisations pour différents supports en utilisant le même code source. Gabriel Florit crée des visualisations de données au Boston Globe et parle des difficultés d’adapter les visualisations de données aux différents supports https://source.opennews.org/en-US/articles/boston-globes-gabriel-florit-responsive-visualizat/.
 
 
-## Linear Chart - 20/01
+## Line Chart - 20/01
 
 La visualisation est une timeline pour le moment responsive mais avec aucune interaction.
 La difficulté est que les interactions certaines interactions sur l'ordinateur avec la précison de la souris ne seront pas possible sur les smartphones.
