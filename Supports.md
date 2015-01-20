@@ -13,7 +13,9 @@ Lorsque nous utilisons un appareil avec une souris, le clic de la souris est pr�
 Les boutons Précédent/Suivant sur les smartphones impliquent encore trop le fait de taper des cibles minuscules. Nous devons éviter à l'utilisateur d'utiliser ces boutons lorsqu'il est entrain de naviguer sur la visualisation.
 
 La visualisation Linear Chart sur un smartphone empèche la visualisation de zones précises.
-L'ajout d'un contrôle de zoom (zoom par pincement ou autrement) peut contribuer à la lisibilité, mais il ne faudrait pas pouvoir zoomez sur un seul point car le contexte se perdrait.
+L'ajout d'un contrôle de zoom (zoom par pincement ou autrement) peut contribuer à la lisibilité.
+
+Les étiquettes sur la courbes qui apparaissent lorsqu'on passe la souris ou le doigt sur un point précis apporte de la lisibilité. Cependant sur les smartphones cette fonctionnalité n'est vraiment pas pratiquable à cause du problème du "gros doigt". Il faut trouver une autre méthode pour avoir des informations plus précises sur une partie de la courbe.
 
 
 ## Avantages suivant le support
