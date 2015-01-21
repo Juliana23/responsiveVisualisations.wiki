@@ -21,7 +21,13 @@ La difficulté est de savoir comment tenir au mieux les interactions sur les sup
 Différents projets ont commencé à travailler sur les visualisations responsive ayant pour but de créer des visualisations pour différents supports en utilisant le même code source. Gabriel Florit crée des visualisations de données au Boston Globe et parle des difficultés d’adapter les visualisations de données aux différents supports https://source.opennews.org/en-US/articles/boston-globes-gabriel-florit-responsive-visualizat/.
 
 
-## Line Chart - 20/01
+## Line Chart
 
+### 20/01
 La visualisation est une timeline pour le moment responsive mais avec aucune interaction.
 Certaines interactions faites sur l'ordinateur avec la précison de la souris ne seront pas possible sur les smartphones. Notamment les étiquettes qui s'affichent sur une partie précise de la courbe lorsqu'on passe le doigt ou la souris.
+
+### 21/01
+La visualisation offre maintenant des points d'information remplaçant les étiquettes qui s'affichaient à toutes les données de la courbe.
+Ces points représentent la moyenne des données de chaque tranche de la courbe. Ils permettent d'obtenir l'allure générale de la courbe. De plus cette fonctionnalité est plus simple à utiliser sur les smartphones.
+Pour le zoom, peut-être faudrait-il zoomer seulement lorsqu'on clique sur un noeud.
