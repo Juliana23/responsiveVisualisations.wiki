@@ -35,7 +35,6 @@ Pour le zoom, peut-être faudrait-il zoomer seulement lorsqu'on clique sur un no
 ### 22/01
 *  Les étiquettes
 Les points affichés par tranche sur la courbe représentant la moyenne n'était pas assez intuitif. Pour améliorer il faudrait que l'utilisateur puisse choisir une portion de la courbe afin qu'on lui affiche la valeur de la moyenne associée. Cette fonctionnalité est à évoluer.
-
 Pour que l'utilisateur ait tout de même des informations présentes sur la courbe. J'ai mis en place un curseur qui suit la souris ou le mouvement du doigt afin de présenter une étiquette associée à la valeur de l'abscisse et de l'ordonnée.
 
 *  La visualisation sur smartphone en mode portrait
