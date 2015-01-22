@@ -31,3 +31,8 @@ Certaines interactions faites sur l'ordinateur avec la précison de la souris ne
 La visualisation offre maintenant des points d'information remplaçant les étiquettes qui s'affichaient à toutes les données de la courbe.
 Ces points représentent la moyenne des données de chaque tranche de la courbe. Ils permettent d'obtenir l'allure générale de la courbe. De plus cette fonctionnalité est plus simple à utiliser sur les smartphones.
 Pour le zoom, peut-être faudrait-il zoomer seulement lorsqu'on clique sur un noeud.
+
+### 22/01
+Les points affichés par tranche sur la courbe représentant la moyenne n'était pas assez intuitif. Pour améliorer il faudrait que l'utilisateur puisse choisir une portion de la courbe afin qu'on lui affiche la valeur de la moyenne associée. Cette fonctionnalité est à évoluer.
+
+Pour que l'utilisateur ait tout de même des informations présentes sur la courbe. J'ai mis en place un curseur qui suit la souris ou le mouvement du doigt afin de présenter une étiquette à côté associée à la valeur de l'abscisse et de l'ordonnée.
