@@ -39,4 +39,4 @@ Pour que l'utilisateur ait tout de même des informations présentes sur la cour
 
 *  **La visualisation sur smartphone en mode portrait**
 Pour résoudre le problème de la lisibilité de la visualisation sur un mobile posé en portrait: j'ai diminué le svg par 2 et agrandi la visualisation par 2 en la translatant vers la droite. Les axes s'adaptent à la taille (divisée par 2) et diminuent le nombre d'information à afficher. On obtient une meilleure lisibilité de la visualisation.
-Une autre méthode plus simple d'utilisation et qui permet de s'adapter à plus de supports est l'utilisation des médias queries css3. Ceci permet de mettre à jour le style de visualisation en fonction de la taille de l'écran de manière dynamique.
+Une autre méthode plus simple d'utilisation et qui permet de s'adapter à plus de supports est l'utilisation des médias queries css3. Ceci permet de mettre à jour le style de visualisation en fonction de la taille de l'écran de manière dynamique. Mise en place également d'une gestion de la quantité d'information sur les axes en fonction de la taille de l'écran.
