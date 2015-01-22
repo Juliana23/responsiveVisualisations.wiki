@@ -33,6 +33,10 @@ Ces points représentent la moyenne des données de chaque tranche de la courbe.
 Pour le zoom, peut-être faudrait-il zoomer seulement lorsqu'on clique sur un noeud.
 
 ### 22/01
+1. Les étiquettes
 Les points affichés par tranche sur la courbe représentant la moyenne n'était pas assez intuitif. Pour améliorer il faudrait que l'utilisateur puisse choisir une portion de la courbe afin qu'on lui affiche la valeur de la moyenne associée. Cette fonctionnalité est à évoluer.
 
 Pour que l'utilisateur ait tout de même des informations présentes sur la courbe. J'ai mis en place un curseur qui suit la souris ou le mouvement du doigt afin de présenter une étiquette associée à la valeur de l'abscisse et de l'ordonnée.
+
+2. La visualisation sur smartphone en mode portrait
+Pour résoudre le problème de la lisibilité de la visualisation sur un mobile posé en portrait: j'ai diminué le svg par 2 et agrandi la visualisation par 2 en la translatant vers la droite. Les axes s'adaptent à la taille (divisée par 2) et diminuent le nombre d'information à afficher. On obtient une meilleure lisibilité de la visualisation.
