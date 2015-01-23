@@ -45,3 +45,8 @@ Une autre méthode plus simple d'utilisation et qui permet de s'adapter à plus 
 Mise en place d'une fonctionnalité de zoom. L'utilisateur a la possibilité de sélectionner une partie de la courbe qu'il souhaite zoomer.
 
 ### 23/01
+*  **Les étiquettes**
+Soit on affiche une barre verticale qui suit le mouvement (souris ou doigt) et indique la valeur en x et y associé à la position de la souris. Si l'utilisateur souhaite la valeur de la courbe il faut qu'il place la souris ou le doigt sur la courbe.
+Soit on affiche un cercle sur la courbe qui suit le mouvement (souris ou doigt) et indique la valeur en x et y associé au point de la courbe.
+
+L'avantage de la première solution est qu'on peut avoir les valeurs de tout ce qu'on souhaite même si le point ne fait pas parti des données. Tandis que la deuxième l'avantage est qu'on peut mettre le curseur n'importe où sur la visualisation on aura forcément les valeurs de l'étiquette associée aux valeurs de la courbe.
