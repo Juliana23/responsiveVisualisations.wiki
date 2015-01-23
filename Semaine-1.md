@@ -34,18 +34,22 @@ Pour le zoom, peut-être faudrait-il zoomer seulement lorsqu'on clique sur un no
 
 ### 22/01
 *  **Les étiquettes**
+
 Les points affichés par tranche sur la courbe représentant la moyenne n'était pas assez intuitif. Pour améliorer il faudrait que l'utilisateur puisse choisir une portion de la courbe afin qu'on lui affiche la valeur de la moyenne associée. Cette fonctionnalité est à évoluer.
 Pour que l'utilisateur ait tout de même des informations présentes sur la courbe. J'ai mis en place un curseur qui suit la souris ou le mouvement du doigt afin de présenter une étiquette associée à la valeur de l'abscisse et de l'ordonnée.
 
 *  **La visualisation sur différentes tailles**
+
 Pour résoudre le problème de la lisibilité de la visualisation sur un mobile posé en portrait: j'ai diminué le svg par 2 et agrandi la visualisation par 2 en la translatant vers la droite. Les axes s'adaptent à la taille (divisée par 2) et diminuent le nombre d'information à afficher. On obtient une meilleure lisibilité de la visualisation.
 Une autre méthode plus simple d'utilisation et qui permet de s'adapter à plus de supports est l'utilisation des médias queries css3. Ceci permet de mettre à jour le style de visualisation en fonction de la taille de l'écran de manière dynamique. Mise en place également d'une gestion de la quantité d'information sur les axes en fonction de la taille de l'écran.
 
 *  **Fonctionnalité de zoom**
+
 Mise en place d'une fonctionnalité de zoom. L'utilisateur a la possibilité de sélectionner une partie de la courbe qu'il souhaite zoomer.
 
 ### 23/01
 *  **Les étiquettes**
+
 Soit on affiche une barre verticale qui suit le mouvement (souris ou doigt) et indique la valeur en x et y associé à la position de la souris. Si l'utilisateur souhaite la valeur de la courbe il faut qu'il place la souris ou le doigt sur la courbe.
 Soit on affiche un cercle sur la courbe qui suit le mouvement (souris ou doigt) et indique la valeur en x et y associé au point de la courbe.
 
