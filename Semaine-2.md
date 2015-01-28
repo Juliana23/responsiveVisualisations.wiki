@@ -6,3 +6,5 @@ Mise en place de la visualisation TreeMap de façon responsive. La visualisation
 Cette approche de TreeMap serait plus difficile à gérer avec des données volumineuses.
 
 ### 28/01
+
+Pour une meilleure visualisation faire une hiérarchie plus descendante avec sur le mousemove l'affichage d'une liste des enfants et au zoom afficher les enfants.
