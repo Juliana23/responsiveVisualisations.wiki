@@ -18,3 +18,8 @@ Mise en place d'un tooltip sur le mousemove qui permet d'afficher la liste des e
 
 ### 30/01
 
+Les noms des parents sont placés en bas dans un coin par convention.
+
+Mise en place d'un lien entre les étiquettes et le hover. Lorsqu'on passe sur une cellule feuille, l'étiquette associée dans le tooltip devient plus éclairée que les autres, permettant ainsi de connaître le nom de cette feuille sans forcément chercher à associer le numéro de la cellule au numéro de l'étiquette.
+
+Afin de ne pas faire de sauts en profondeur et par conséquent se perdre dans la hiérarchie, le zoom amène sur une profondeur - 1 à chaque clic.
