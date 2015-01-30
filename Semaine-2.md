@@ -11,5 +11,10 @@ Pour une meilleure visualisation de la hiérarchie il faudrait ajouter une fonct
 
 ### 29/01
 
-Mise en place d'un highlight sur le mousemove lorsqu'on passe sur une cellule. Ce highlight met en évidence la hiérarchie en encadrant toutes les cellules appartenant au parent. Pour cela je récupère le parent du noeud sur lequel la souris se trouve. Je récupère également la liste des parents de tous les autres noeuds et compare avec le parent du noeud sélectionné afin de savoir si ces noeuds sont des enfants. Chaque noeuds enfants sera plus éclairé que les autres noeuds.
-Pour l'encadrement je recupère les noeuds enfants et cherche les points des extrémités de ce groupe de cellules afin d'ajouter un path avec ces points en données.
+Mise en place d'un highlight sur le mousemove lorsqu'on passe sur une cellule. Ce highlight met en évidence la hiérarchie en encadrant toutes les cellules appartenant au parent. Pour cela il faut prendre le parent du noeud sur lequel la souris se trouve ainsi que la liste des parents de tous les autres noeuds et comparer avec le parent du noeud sélectionné afin de savoir si ces noeuds sont des enfants. Chaque noeuds enfants sera plus éclairé que les autres noeuds.
+Pour l'encadrement il faut recupèrer les noeuds enfants et chercher les points des extrémités (xMin, yMin, xMax, yMax) de ce groupe de cellules afin d'ajouter un path avec ces points en données.
+
+Mise en place d'un tooltip sur le mousemove qui permet d'afficher la liste des enfants du parent selectionné. Ce tooltip affiche une liste numérotée où chaque numéro est associé à une cellule enfant feuille. Si ce n'est pas une feuille alors le numéro est affiché dans le tooltip mais pas dans la cellule. Le changement de couleur permet de différencier les enfants et de comprendre si jamais aucun numéro n'est inscrit sur les cellules.
+
+### 30/01
+
