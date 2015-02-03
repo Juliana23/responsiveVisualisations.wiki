@@ -10,7 +10,7 @@ Gestion du touch sur les smartphones en utilisant la librairie Hammer.js. Au "do
 
 Pour une meilleure lisibilité mise en place, lorsqu'on descend dans la hiérarchie, mettre tout en haut le nom père sur lequel on est ainsi que mettre directement le tooltip en place sur le noeud cliqué.
 
-*** Généricité **
+*  **Généricité **
 
 Le but de cette généricité est d'offrir à un développeur des outils pour gérer plus facilement le changement de support pour une visualisation. Suivant le support les interactions ne sont pas les mêmes ainsi que les tailles des écrans. Il faut se demander ce qui serait possible de proposer comme objets générics utilisable suivant n'importe qu'elle visualisation.
 Un état de l'art sur l'extension de d3js est nécessaire. Il existe c3js qui étend la librairie d3js et propose des composants génériques.
