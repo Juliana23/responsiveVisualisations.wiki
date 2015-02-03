@@ -8,4 +8,4 @@ Gestion du touch sur les smartphones en utilisant la librairie Hammer.js. Au "do
 
 ## 03/02
 
-Pour une meilleure lisibilité il faudrait, lorsqu'on descend dans la hiérarchie, mettre tout en haut le nom père sur lequel on est ainsi que mettre directement le tooltip en place sur le noeud cliqué.
+Pour une meilleure lisibilité mise en place, lorsqu'on descend dans la hiérarchie, mettre tout en haut le nom père sur lequel on est ainsi que mettre directement le tooltip en place sur le noeud cliqué.
