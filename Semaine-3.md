@@ -36,7 +36,15 @@ Création d'une feuille de style générique et paramétrable. Ce fichier est un
 		@sm-max: 1024px;
 		
 		@phone: ~"only screen and (max-width: @{xs-max})";
-		
+		@phone-landscape: ~"only screen and (min-width: @{xs-min}) and (max-width: @{xs-max-o})";
+		@tablet: ~"only screen and (min-width: @{sm-min}) and (max-width: @{sm-max})";
+		@desktop: ~"only screen and (min-width: @{md-min})";
+		@large: ~"only screen and (min-width: @{lg-min})";
+		@phone-portrait-strict: ~"only screen and (min-device-width: @{xs-min}) and (max-device-width: @{xs-max-o}) and (orientation: portrait)";
+		@phone-landscape-strict: ~"only screen and (min-device-width: @{xs-min}) and (max-device-width: @{xs-max-o}) and (orientation: landscape)";
+		@tablet-landscape-strict: ~"only screen and (min-device-width: @{sm-min}) and (max-device-width: @{sm-max}) and (orientation: landscape)";
+		@tablet-portrait-strict: ~"only screen and (min-device-width: @{sm-min}) and (max-device-width: @{sm-max}) and (orientation: portrait)";
+				
 		/* Smartphones (portrait and landscape) ----------- */
 		@media @phone {
 			@{namespaceLabel} {
