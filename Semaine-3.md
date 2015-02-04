@@ -20,3 +20,40 @@ Il faut réfléchir quelle partie de code est à écrire de façon générique a
 
 Un premier point utile pour les développeurs serait de pouvoir paramétrer les media queries. Pour cela j'utilise la librairie less. Less est une librairie qui étend le CSS permettant notamment de paramétrer le css.
 Le problème est comment faire pour proposer une feuille de style générique et paramétrable sur les media queries.
+
+Création d'une feuille de style générique et paramétrable. Ce fichier est un .less composé de namespace paramétrables qui sont les classes sur lequelles s'applique le responsive, de périphériques qui dépendent de tailles min, max et d'orientation. Ces tailles sont elles aussi paramétrables.
+
+`@namespaceLabel: .responsive text;
+@namespaceTooltip: .fixed_tooltip ol;
+
+@xs-min: 321px;
+@sm-min: 768px;
+@md-min: 1024px;
+@lg-min: 1824px;
+
+@xs-max: 320px;
+@xs-max-o: 768px;
+@sm-max: 1024px;
+
+@phone:          			~"only screen and (max-width: @{xs-max})";
+@phone-landscape:			~"only screen and (min-width: @{xs-min}) and (max-width: @{xs-max-o})";
+@tablet:         			~"only screen and (min-width: @{sm-min}) and (max-width: @{sm-max})";
+@desktop:        			~"only screen and (min-width: @{md-min})";
+@large:          			~"only screen and (min-width: @{lg-min})";
+@phone-portrait-strict:		~"only screen and (min-device-width: @{xs-min}) and (max-device-width: @{xs-max-o}) and (orientation: portrait)";
+@phone-landscape-strict:	~"only screen and (min-device-width: @{xs-min}) and (max-device-width: @{xs-max-o}) and (orientation: landscape)";
+@tablet-landscape-strict:	~"only screen and (min-device-width: @{sm-min}) and (max-device-width: @{sm-max}) and (orientation: landscape)";
+@tablet-portrait-strict:	~"only screen and (min-device-width: @{sm-min}) and (max-device-width: @{sm-max}) and (orientation: portrait)";
+
+/* Smartphones (portrait and landscape) ----------- */
+@media @phone {
+	@{namespaceLabel} {
+		font-size: 20px;
+	}
+    @{namespaceTooltip} {
+		width: 100px;
+		max-width: 100px;
+		font-size: 14px;
+		line-height: 16px;
+	}
+};`
