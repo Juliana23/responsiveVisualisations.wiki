@@ -14,7 +14,7 @@ Pour une meilleure lisibilité mise en place, lorsqu'on descend dans la hiérarc
 
 Le but de cette généricité est d'offrir à un développeur des outils pour gérer plus facilement le changement de support pour une visualisation. Suivant le support les interactions ne sont pas les mêmes ainsi que les tailles des écrans. Il faut se demander ce qui serait possible de proposer comme objets générics utilisable suivant n'importe qu'elle visualisation.
 Un état de l'art sur l'extension de d3js est nécessaire. Il existe c3js qui étend la librairie d3js et propose des composants génériques.
-Il faut réfléchir quelle partie de code est à écrire de façon générique afin de proposer aux développeurs des composants pouvant s'adapter à différents supports. Ce code pourrait par la suite être intégré à C3js.
+Il faut réfléchir quelle partie de code est à écrire de façon générique afin de proposer aux développeurs des composants pouvant s'adapter à différents supports. Ce code pourrait par la suite être intégré à C3js. Par exemple un objet générique pour les axes où l'utilisateur n'aurait pas besoin d'appeler cet objet à chaque resize mais c'est cet objet qui s'en chargerait tout seul.
 
 ## 04/02
 
