@@ -19,4 +19,4 @@ Il faut réfléchir quelle partie de code est à écrire de façon générique a
 ## 04/02
 
 Un premier point utile pour les développeurs serait de pouvoir paramétrer les media queries. Pour cela j'utilise la librairie less. Less est une librairie qui étend le CSS permettant notamment de paramétrer le css.
-Le problème est comment faire pour proposer une feuille de style générique sur les media queries.
+Le problème est comment faire pour proposer une feuille de style générique et paramétrable sur les media queries.
