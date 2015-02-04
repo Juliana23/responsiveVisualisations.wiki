@@ -21,7 +21,7 @@ Il faut réfléchir quelle partie de code est à écrire de façon générique a
 Un premier point utile pour les développeurs serait de pouvoir paramétrer les media queries. Pour cela j'utilise la librairie less. Less est une librairie qui étend le CSS permettant notamment de paramétrer le css.
 Le problème est comment faire pour proposer une feuille de style générique et paramétrable sur les media queries.
 
-Création d'une feuille de style générique et paramétrable. Ce fichier est un .less composé de namespace paramétrables qui sont les classes sur lequelles s'applique le responsive, de périphériques qui dépendent de tailles min, max et d'orientation. Ces tailles sont elles aussi paramétrables.
+Création d'une feuille de style générique et paramétrable. Ce fichier est un .less composé de namespace, paramétrables qui sont les classes sur lequelles s'applique le responsive, de périphériques, qui dépendent des tailles min, max, et de l'orientation. Ces tailles sont elles aussi paramétrables.
 
 		@namespaceLabel: .responsive text;
 		@namespaceTooltip: .fixed_tooltip ol;
