@@ -62,10 +62,10 @@ Commencement de la création d'un objet générique "axis". Pour le moment les a
 
 ## 05/02
 
-Il faut regarder pour rendre l'objet axis responsive. Le développeur doit attribuer une taille initiale à son conteneur des axes. Cependant lors de resize ce n'est pas à lui d'attribuer à chaque fois la nouvelle taille du conteneur. Pour cela il faut calculer la proportion du conteneur sur la taille de l'écran. 
-Pour calculer la proportion du conteneur on récupère le pourcentage entre la taille de l'écran et la taille du conteneur.
+Il faut regarder pour rendre l'objet axis responsive. Le développeur doit attribuer une taille initiale à son conteneur des axes. Cependant lors de resize ce n'est pas à lui d'attribuer à chaque fois la nouvelle taille du conteneur. Pour cela il faut calculer l'écart entre le conteneur et la taille de l'écran. 
+Pour calculer la proportion du conteneur on récupère l'écart entre la taille de l'écran et la taille du conteneur.
 
-		window.innerWidth / my.g().attr("width")
-		window.innerHeight / my.g().attr("height")
+		window.innerWidth - my.g().attr("width")
+		window.innerHeight - my.g().attr("height")
 
-Une fois que l'on connait la proportion initiale, à chaque resize il faut garder cette même proportion et donc diviser la taille de l'écran par celle-ci. Cela revient à résoudre une équation à une inconnue où la taille du conteneur est notre inconnu.
+Une fois que l'on connait l'écart initiale, à chaque resize il faut garder cette même proportion et donc soustraire la taille de l'écran par celui-ci.
