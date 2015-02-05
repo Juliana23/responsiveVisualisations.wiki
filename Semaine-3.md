@@ -68,4 +68,4 @@ Pour calculer la proportion du conteneur on récupère le pourcentage entre la t
 		window.innerWidth / my.g().attr("width")
 		window.innerHeight / my.g().attr("height")
 
-Une fois que l'on connait la proportion initiale, à chaque resize il faut garder cette même proportion et donc diviser la taille de l'écran par celle-ci.
+Une fois que l'on connait la proportion initiale, à chaque resize il faut garder cette même proportion et donc diviser la taille de l'écran par celle-ci. Cela revient à résoudre une équation à une inconnue où la taille du conteneur est notre inconnu.
