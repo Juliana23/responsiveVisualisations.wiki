@@ -57,3 +57,9 @@ Création d'une feuille de style générique et paramétrable. Ce fichier est un
 				line-height: 16px;
 			}
 		};
+
+Commencement de la création d'un objet générique "axis". Pour le moment les axes s'affichent mais ne sont pas responsive. Le développeur doit fournir plusieurs options afin d'utiliser l'objet.
+
+## 05/02
+
+Il faut regarder pour rendre l'objet axis responsive.
