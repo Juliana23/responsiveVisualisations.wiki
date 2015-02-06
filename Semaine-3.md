@@ -69,3 +69,15 @@ Pour calculer la proportion du conteneur on récupère l'écart entre la taille 
 		window.innerHeight - my.g().attr("height")
 
 Une fois que l'on connait l'écart initiale, à chaque resize il faut garder ce même écart et donc soustraire la taille de l'écran par celui-ci.
+
+## 06/02
+Création d'un objet générique tooltip avec comme méthode de positionnement: un tooltip créé à l'initialisation et un affichage dynamique du contenu (le tooltip est redessiné à chaque envoie d'un nouveau contenu créé par l'utilisateur).
+
+Création de fonctions dans les objets génériques afin que le développeur puisse créer ses propres évènements sur l'objet. Par défaut les objets ont l'évènement "redraw" qui appelle leur fonction "my.tooltip().draw". Pour utiliser l'évènement "redraw" le développeur à seulement besoin d'écrire la ligne suivante avec les paramètres qu'il souhaite envoyer.
+
+		my.tooltip().trigger("redraw", html);
+
+Cet évènement va redessiner le tooltip avec html comme contenu.
+Ces créations d'évènements sont mis en place sur l'objet axis et tooltip.
+
+L'objet tooltip est fonctionnel pour les deux visualisations et retire environ 40 lignes de code de chaque visualisation. L'objet calcul sa position sur la visualisation en fonction du conteneur, si l'utilisateur n'en donne pas.
