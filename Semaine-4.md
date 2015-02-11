@@ -7,29 +7,30 @@ Création d'un objet event, qui fait le lien entre les différents évènements 
 
 Création d'un objet selector qui se charge de l'affichage des parents sur tous les niveaux.
 Commencement de la rédaction du rapport avec l'élaboration du plan : 
--Introduction
--Etat de l'art
- -Les visualisations pour mobiles et tablettes
- -Les visualisations responsives
- -Les extensions de d3
--Problématique
- -Comment passer d'un support à un autre
-  -Problème de précision
-  -Problème des évènements
-  -Visualisation TimeLine
-  -Visualisation TreeMap
- -Avantages suivant le support
-  -Les ordinateurs
-  -Les smartphones
--Travail réalisé
- -Visualisation TimeLine
- -Visualisation TreeMap
- -Création des objets génériques
-  -Objet tooltip
-  -Objet axis
-  -Objet brush
-  -Objet event
--Références
--Annexes
+
+		-Introduction
+		-Etat de l'art
+		 -Les visualisations pour mobiles et tablettes
+		 -Les visualisations responsives
+		 -Les extensions de d3
+		-Problématique
+		 -Comment passer d'un support à un autre
+		  -Problème de précision
+		  -Problème des évènements
+		  -Visualisation TimeLine
+		  -Visualisation TreeMap
+		 -Avantages suivant le support
+		  -Les ordinateurs
+		  -Les smartphones
+		-Travail réalisé
+		 -Visualisation TimeLine
+		 -Visualisation TreeMap
+		 -Création des objets génériques
+		  -Objet tooltip
+		  -Objet axis
+		  -Objet brush
+		  -Objet event
+		-Références
+		-Annexes
 
 ## 11/02
