@@ -34,3 +34,5 @@ Commencement de la rédaction du rapport avec l'élaboration du plan :
 		-Annexes
 
 ## 11/02
+
+L'objet selector se met à jour si on zoom mais ne redimensionne pas l'encradrement lorsque nous faisons un resize de la fenêtre.
