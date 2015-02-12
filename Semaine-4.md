@@ -22,14 +22,19 @@ Commencement de la rédaction du rapport avec l'élaboration du plan :
 		 -Avantages suivant le support
 		  -Les ordinateurs
 		  -Les smartphones
-		-Travail réalisé
+		-Travail préliminaire
 		 -Visualisation TimeLine
 		 -Visualisation TreeMap
-		 -Création des objets génériques
+		  -Objet selector
+		-Travail sur le responsive
+		 -Création d'objets génériques
 		  -Objet tooltip
 		  -Objet axis
 		  -Objet brush
 		  -Objet event
+		 -Utilisation des medias queries
+		  -Différentes valeurs suivant les supports
+		  -Medias queries configurables avec less
 		-Références
 		-Annexes
 
