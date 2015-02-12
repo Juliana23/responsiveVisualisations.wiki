@@ -43,3 +43,5 @@ Mise en place d'un objet event commum renvoyé par l'objet générique event. Si
 Pour que les variables soient configurables à partir de JavaScript je récupère toutes les propriétés du ficher less, les parses pour n'obtenir que les variables avec key, value, je génère les setters et getters où les setters appliquent la fonction less.modifyVars. Le problème est si on appelle plusieurs setters les uns après les autres le fichier less est rechargé et écrase à chaque fois les valeurs précédentes. Il faut trouver une astuce pour que le fichier less ne soit chargé qu'une fois et à la fin.
 
 ## 12/02
+
+Correction bug sur l'objet selector, les labels ne s'enlevaient pas s'il n'y avait pas assez de place dans la cellule. Mise en place du titre parent au milieu du conteneur de selector en prenant en compte la taille du conteneur parent et le gap entre le conteneur parent et le conteneur de selector. C'est donc l'objet selector qui gère l'emplacement du titre sans que le développeur ne précise la position ou la taille des conteneurs.
