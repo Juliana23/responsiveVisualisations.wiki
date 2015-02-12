@@ -36,3 +36,10 @@ Commencement de la rédaction du rapport avec l'élaboration du plan :
 ## 11/02
 
 L'objet selector se met à jour si on zoom mais ne redimensionne pas l'encradrement lorsque nous faisons un resize de la fenêtre.
+Correction du bug lors du resize pour le redimensionnement des encadrements.
+
+Mise en place d'un objet event commum renvoyé par l'objet générique event. Si l'objet event est de type Touch Event ou Hammer Event il est transformé en MouseEvent et est renvoyé au développeur sur un faux évènement. Pour le Hammer Event comme il est encapsulé je récupère event.gesture.srcEvent et le transforme ensuite.
+
+Pour que les variables soient configurables à partir de JavaScript je récupère toutes les propriétés du ficher less, les parses pour n'obtenir que les variables avec key, value, je génère les setters et getters où les setters appliquent la fonction less.modifyVars. Le problème est si on appelle plusieurs setters les uns après les autres le fichier less est rechargé et écrase à chaque fois les valeurs précédentes. Il faut trouver une astuce pour que le fichier less ne soit chargé qu'une fois et à la fin.
+
+## 12/02
