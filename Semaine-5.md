@@ -1,7 +1,13 @@
 ## 16/02
 
-Rédaction de la première version rapport.
+Rédaction de la première version du rapport.
 
 ## 17/02
 
-Intégration des visualisations sur la page "gh-pages" de github. Les visualisations se trouvent dans une iframe. Le changement de la visualisation se fait sur un onclick d'un bouton en changeant la source de l'iframe.
+Intégration des visualisations sur la page "gh-pages" de github http://juliana23.github.io/responsiveVisualisations/. Les visualisations se trouvent dans une iframe. Le changement de la visualisation se fait sur un onclick d'un bouton en changeant la source de l'iframe.
+
+Rédaction de la deuxième version du rapport.
+
+## 18/02
+
+Ajout de l'évènement swipe pour changer de visualisation sans cliquer forcément sur le bouton.
