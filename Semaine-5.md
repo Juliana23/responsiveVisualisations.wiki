@@ -18,4 +18,4 @@ Ebauche plan présentation. Commencement d'un powerpoint.
 
 ## 20/02
 
-Ajout de JavaScript doc.
+Ajout de la JavaScript doc avec YUI.
