@@ -11,3 +11,11 @@ Rédaction de la deuxième version du rapport.
 ## 18/02
 
 Ajout de l'évènement swipe pour changer de visualisation sans cliquer forcément sur le bouton.
+
+## 19/02
+
+Ebauche plan présentation. Commencement d'un powerpoint.
+
+## 20/02
+
+Ajout de JavaScript doc.
