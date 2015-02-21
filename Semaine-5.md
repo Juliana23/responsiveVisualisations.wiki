@@ -14,17 +14,17 @@ Ajout de l'évènement swipe pour changer de visualisation sans cliquer forcéme
 
 ## 19/02
 
-Ebauche plan présentation. Commencement d'un powerpoint.
-Contexte
-Problématiques
-Méthodes de recherches
-Etat de l’art
-Points critiques
-Solutions/Généralisation
-Conclusion
-Références
-Remerciements
-Questions
+		-Ebauche plan présentation. Commencement d'un powerpoint.
+		-Contexte
+		-Problématiques
+		-Méthodes de recherches
+		-Etat de l’art
+		-Points critiques
+		-Solutions/Généralisation
+		-Conclusion
+		-Références
+		-Remerciements
+		-Questions
 
 
 ## 20/02
